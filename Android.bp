@@ -76,6 +76,7 @@ cc_library {
         "//external/mesa3d:__subpackages__",
         "//external/perfetto:__subpackages__",
         "//external/puffin:__subpackages__",
+        "//external/rsync:__subpackages__",
         "//external/squashfs-tools/squashfs-tools:__subpackages__",
         "//external/stg:__subpackages__",
         "//frameworks/base/ravenwood/libs/perfetto:__subpackages__",
